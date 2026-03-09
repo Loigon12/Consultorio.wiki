@@ -1,3 +1,2 @@
-# Diagramas UML
-
+# Estructura del proyecto
 [Diagramas](Diagramas)

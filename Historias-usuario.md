@@ -1,6 +1,6 @@
 | Identificador | Nombre | Descripción |
 | ------------- | ------ | ----------- |
-| [HU001](HU001)| Registrar Clientes | Como <> quiero poder <> para <> |
+| [HU001](HU001)| Registrar Clientes | Como Usuario quiero poder registrarme en el consultorio con mis datos para poder navegar dentro de la pagina |
 | [HU002](HU002)| Visualizar agenda |  Como <> quiero poder <> para <>  |
 | [HU003](HU003)| Agendar citas |  Como <> quiero poder <> para <>  |
 | [HU004](HU004)| Administrar citas |  Como <> quiero poder <> para <>  |

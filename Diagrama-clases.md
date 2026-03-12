@@ -1,1 +1,1 @@
-<img width="3000" height="2000" alt="Diagrama de clases proyecto drawio" src="https://github.com/user-attachments/assets/fc8159dc-1f57-4f78-bced-540300f17a13" />
+<img width="1646" height="923" alt="Diagrama de clases drawio" src="https://github.com/user-attachments/assets/2deea3ed-82d1-4173-ab61-5940829eaac9" />

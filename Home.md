@@ -1,5 +1,5 @@
 # Consultorio 
-Aquí se encuentra toda la información técnica acerca del proyecto de ingeniería de software, el consultorio odontológico de Rosa Ducuara. Podras encontrar las [Historias de usuario](Historias-usuario) y la [Estructura del proyecto](Diagramas)
+En este proyecto se desarrollará la página web del consultorio odontológico de Rosa Ducuara. Surge como respuesta a una problemática relacionada con la organización en la agendación de citas de pacientes. Para solucionarlo, se requiere un medio digital que automatice este proceso y, al mismo tiempo, proporcione un canal de comunicación que fortalezca la presencia digital del consultorio.
 
 ## Unibague
 ### Integrantes:

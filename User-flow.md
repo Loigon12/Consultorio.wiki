@@ -1,1 +1,2 @@
-![Diagrama user flow](https://github.com/user-attachments/assets/d317c250-da1e-4bc5-822d-0844ecd714e3)
+
+![Diagrama user flow](https://github.com/user-attachments/assets/c34d86e4-9b3f-4dd6-8f0a-dfbb572af74a)
